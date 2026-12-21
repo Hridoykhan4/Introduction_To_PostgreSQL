@@ -1,5 +1,4 @@
-/* 
-CREATE TABLE if not exists students (
+/* CREATE TABLE if not exists students (
   student_id SERIAL PRIMARY KEY,
   first_name VARCHAR(50) not null,
   last_name VARCHAR(50) not null,
@@ -44,6 +43,124 @@ CREATE TABLE if not exists students (
 --   ('Sadia', 'Afrin', 20, 'A+', 'Software Engineering', 'sadia.afrin30@example.com', '2006-01-01', 'O+', 'Bangladesh');
 
 -- using select
-select * from students
+-- select * from students
+-- select first_name, age from students
 
-*/
+-- column alias
+-- select first_name as "First Name", age as "USER AGE", blood_group as "Blood" from students
+
+-- sorting
+-- select first_name, blood_group, country, dob, age from students order by age asc
+-- select first_name, blood_group, country, dob, age from students order by dob desc
+
+-- distinct, kono ekTa column er distinct value koyta ase dekhe feltasi, country koyta ase total
+-- select distinct country from students
+-- select distinct course from students
+
+-- data filtering
+-- = operator
+-- select students from Pakistan
+-- select first_name, country from students where country = 'Pakistan'
+
+-- select students with 'A' grade in physics
+-- select first_name, last_name from students where grade = 'A'
+
+-- select students with a specific blood group ('A+')
+-- select first_name from students where blood_group = 'A+'
+
+-- OR Operator
+-- Select students from the nepal or from Bangladesh
+-- select first_name, last_name, country from students where country = 'India' or country = 'Nepal'
+
+-- select students with a grade of 'A' or 'B' in Mathematics or Physics (AND, OR mix)
+-- select first_name, grade, course from students
+-- where (grade = 'A' or grade = 'B') and (course = 'Mathematics' or course = 'Physics')
+
+-- AND Operator
+-- Select students from the nepal the age is 20
+-- select first_name, country, age from students where country = 'Nepal' and age = 20
+
+-- Select students from the Nepal or from Bangladesh and the age is 20
+-- select first_name, country, age from students where (country = 'Nepal' or country= 'Bangladesh') and age = 20
+
+
+-- Comparison operators
+-- select students older than 20
+-- select * from students
+-- where age > 20
+
+-- select * from students
+-- where age >= 20
+
+-- select students those are not from BD
+-- select first_name, country from students where country != 'Bangladesh'
+-- select first_name from students where country <> 'Bangladesh'
+
+-- between operator
+--  select students whose age is between 20 and 22
+--select first_name, last_name, age from students where age between 20 and 22    -- 20 & 22 (shoho) er moddhe
+
+-- select distinct age from students
+-- select students those of birth is between 2006-2008
+-- select first_name, last_name, dob from students where 
+-- dob between '2006-01-01' and '2008-01-01'
+
+
+-- select students from nepal, pakistan or india
+-- select first_name, age from students where country = 'Nepal' or country = 'Pakistan' or country = 'India'
+-- select first_name, country from students where country in ('Pakistan', 'Nepal', 'India')
+
+-- select students enrolled in 'Physics', 'Mathematics', 'Biology'
+-- select first_name, course from students where course in ('Physics', 'Biology')
+
+-- Like, ILike, search type er kaj
+-- Select students whose first name starts with 'A'
+-- select * from students where first_name like 'A%'
+-- M diye shuru kin2 total character hobe total 6, mane M er por _____
+-- select first_name from students where first_name like 'M_____' -- Maliha, Mehedi
+-- shurute ja iccha ta sheshe a thakbe
+-- select first_name from students where first_name like '%a'
+
+-- shurute ja iccha last er aager character a
+-- select first_name from students where first_name like '%a_' --Arafat, Rifat, Imran, Rayhan
+
+-- select first_name from students where first_name like '%a__' -- Rumana, Farhana
+
+-- case insensitive, m/M doesn't matter
+-- select first_name from students where first_name ilike 'm%'
+
+-- select students whose last name ends with 'n'
+-- select last_name, country from students where last_name like '%n'
+
+
+
+
+-- Not operator
+-- select students who are not from Bangladesh
+
+
+-- Select students who are not from Bangladesh
+
+-- NOT OPERATOR
+-- Select students those are not from Bangladesh
+-- select first_name, country from students where not country = 'Bangladesh'
+-- Select students whose grade is not 'A'
+select first_name, grade from students where not grade = 'A'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ */
